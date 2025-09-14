@@ -1,0 +1,25 @@
+### Create a student
+POST http://localhost:3000/students
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "age": 20,
+  "grade": "A"
+}
+
+### Get all students
+GET http://localhost:3000/students
+
+### Update a student
+PUT http://localhost:3000/students/1
+Content-Type: application/json
+
+{
+  "name": "Jane Doe",
+  "age": 21,
+  "grade": "B"
+}
+
+### Delete a student
+DELETE http://localhost:3000/students/1
